@@ -1,0 +1,214 @@
+
+         <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mim - Francisco Plínio</title>
+    <style>
+        /* Reset Geral */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f4f8;
+            color: #102a43;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Cabeçalho em Azul */
+        header {
+            background: linear-gradient(135deg, #0b4f6c, #01baef);
+            color: #ffffff;
+            text-align: center;
+            padding: 3.5rem 1rem;
+            box-shadow: 0 4px 10px rgba(11, 79, 108, 0.2);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        /* Área Principal */
+        main {
+            max-width: 850px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+            flex: 1;
+            width: 100%;
+        }
+
+        /* Cards de Conteúdo */
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 25px rgba(16, 42, 67, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        .card h2 {
+            color: #0b4f6c;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #bfe3f2;
+            padding-bottom: 0.5rem;
+            font-size: 1.8rem;
+        }
+
+        /* Container do Perfil (Sobre Mim) */
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        /* Estilização da imagem */
+        .profile-img {
+            width: 220px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 16px;
+            object-fit: cover;
+            border: 4px solid #0b4f6c;
+            box-shadow: 0 8px 20px rgba(11, 79, 108, 0.2);
+        }
+
+        .text-content p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            color: #334e68;
+        }
+
+        /* Sistema de Grid para os Hobbies */
+        .hobbies-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .hobby-item {
+            background: #f0f8ff;
+            border-left: 5px solid #01baef;
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .hobby-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(1, 186, 239, 0.1);
+        }
+
+        .hobby-item span {
+            font-size: 2.2rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .hobby-item h3 {
+            margin-bottom: 0.5rem;
+            color: #0b4f6c;
+        }
+
+        .hobby-item p {
+            color: #486581;
+            font-size: 1rem;
+        }
+
+        /* Rodapé em Azul Escuro */
+        footer {
+            background: #062c3d;
+            color: #bfe3f2;
+            text-align: center;
+            padding: 1.8rem 1rem;
+            margin-top: auto;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Responsividade para Telas Maiores */
+        @media (min-width: 650px) {
+            .profile-container {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+            
+            .hobbies-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho da Página -->
+    <header>
+        <h1>Francisco Plínio</h1>
+        <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        
+        <!-- Seção Sobre Mim -->
+        <section class="card">
+            <h2>Sobre Mim</h2>
+            <div class="profile-container">
+                <!-- A FOTO ESTÁ LINKADA AQUI ABAIXO -->
+                <img src=".we1000046427bp" alt="1000046427.webp" class="profile-img">
+                
+                <div class="text-content">
+                    <p>Olá! Meu nome é <strong>Francisco Plínio</strong>. Sou um entusiasta do universo tech e atualmente estou cursando o 2º semestre da faculdade de Análise e Desenvolvimento de Sistemas.</p>
+                    <p>Busco compreender a fundo como as tecnologias impactam o nosso dia a dia e estou focado em aprender a construir códigos limpos, eficientes e visualmente agradáveis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Hobbies -->
+        <section class="card">
+            <h2>Hobbies & Interesses</h2>
+            <div class="hobbies-grid">
+                
+                <!-- Hobby 1 -->
+                <div class="hobby-item">
+                    <span>🚀</span>
+                    <h3>Tecnologia</h3>
+                    <p>Estudar desenvolvimento, acompanhar novos lançamentos do mercado de software e hardware e explorar o uso de ferramentas inteligentes.</p>
+                </div>
+                
+                <!-- Hobby 2 -->
+                <div class="hobby-item">
+                    <span>🗺️</span>
+                    <h3>Viajar</h3>
+                    <p>Conhecer lugares novos, desbravar caminhos diferentes, vivenciar novas culturas e colecionar boas memórias pelo mundo.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé com o nome do aluno e o ano atual -->
+    <footer>
+        <p>Desenvolvido por Francisco Plínio &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
